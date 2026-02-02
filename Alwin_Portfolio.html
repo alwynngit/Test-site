@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ALWIN C ABHILASH</title>
+<style>
+body{font-family:Arial;background:#0f172a;color:#fff;margin:0}
+header{padding:30px;text-align:center;background:#020617}
+section{padding:20px}
+.card{background:#020617;padding:15px;border-radius:12px;margin-bottom:15px}
+input,textarea,button{padding:8px;border-radius:6px;border:none;margin-top:5px}
+button{background:#22c55e;color:#000;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<h1>ALWIN C ABHILASH</h1>
+<p>Student | Tech Enthusiast | Developer</p>
+</header>
+<section>
+<div class="card">
+<h2>My Skills</h2>
+<ul id="skillList"></ul>
+<input id="skillInput" placeholder="Add new skill">
+<button onclick="addSkill()">Add Skill</button>
+</div>
+<div class="card">
+<h2>Upload Work</h2>
+<input type="file">
+</div>
+<div class="card">
+<h2>Fake Resume</h2>
+<p><b>Name:</b> Alwin C Abhilash</p>
+<p><b>Email:</b> alwin.fake@mail.com</p>
+<p><b>Education:</b> B.Tech Computer Science</p>
+<p><b>Skills:</b> C, Python, Web Development</p>
+<p><b>Experience:</b> Intern at FakeTech Solutions</p>
+</div>
+</section>
+<script>
+function addSkill(){
+let s=document.getElementById('skillInput').value;
+if(s){
+let li=document.createElement('li');
+li.textContent=s;
+document.getElementById('skillList').appendChild(li);
+document.getElementById('skillInput').value='';
+}}
+</script>
+</body>
+</html>
